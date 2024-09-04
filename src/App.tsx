@@ -49,4 +49,14 @@ const App: React.FC = () => {
     if (chainId === "0x89") {
     } else {
       toast.error("Please select Polygon mainnet.", {
-   
+        theme: "dark",
+      });
+      setProvider(null);
+    }
+  };
+  async function connect() {
+    try {
+      if (window.ethereum.chainId === "0x89") {
+        const web3Provider = await web3Modal.connect();
+
+        web3Provider.on("accountsChanged
