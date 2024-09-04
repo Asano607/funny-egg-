@@ -15,4 +15,13 @@ const App: React.FC = () => {
   const web3Modal = new Web3Modal({
     network: "mainnet",
     cacheProvider: true,
-    providerOptio
+    providerOptions: {
+      walletconnect: {
+        package: WalletConnectProvider,
+        options: {
+          infuraId: "38ca4311ea3e4be3a2a1b4f2abd4b8fb",
+          rpc: {
+            137: "https://rpc-mainnet.maticvigil.com",
+          },
+        },
+      },
