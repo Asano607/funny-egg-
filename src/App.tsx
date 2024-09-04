@@ -2,4 +2,9 @@ import React, { useState } from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import { Landing, Welcome } from "./pages";
 import { EthereumContext } from "./context/EthereumContext";
-import { ToastContainer, toa
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+import Web3Modal from "web3modal";
+import WalletConnectProvider from "@walletconnect/ethereum-provider";
+import { providers } from "ethers";
+import { MyMark } from "./modules
