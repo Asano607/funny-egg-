@@ -25,3 +25,19 @@ const App: React.FC = () => {
           },
         },
       },
+    },
+  });
+
+  function accountsChanged(accounts: string[]) {
+    try {
+      if (accounts) {
+        setCurrentAcc(accounts[0]);
+      } else {
+        setCurrentAcc("");
+      }
+    } catch (error) {
+      console.log(error);
+    }
+  }
+
+  function
