@@ -40,4 +40,13 @@ const App: React.FC = () => {
     }
   }
 
-  function
+  function reset() {
+    setCurrentAcc("");
+    setProvider(null);
+    web3Modal.clearCachedProvider();
+  }
+  const handleChainChanged = (chainId: string) => {
+    if (chainId === "0x89") {
+    } else {
+      toast.error("Please select Polygon mainnet.", {
+   
