@@ -7,4 +7,12 @@ import "react-toastify/dist/ReactToastify.css";
 import Web3Modal from "web3modal";
 import WalletConnectProvider from "@walletconnect/ethereum-provider";
 import { providers } from "ethers";
-import { MyMark } from "./modules
+import { MyMark } from "./modules/MyMark";
+
+const App: React.FC = () => {
+  const [provider, setProvider] = useState<any>(null);
+  const [currentAcc, setCurrentAcc] = useState("");
+  const web3Modal = new Web3Modal({
+    network: "mainnet",
+    cacheProvider: true,
+    providerOptio
