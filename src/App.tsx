@@ -59,4 +59,10 @@ const App: React.FC = () => {
       if (window.ethereum.chainId === "0x89") {
         const web3Provider = await web3Modal.connect();
 
-        web3Provider.on("accountsChanged
+        web3Provider.on("accountsChanged", accountsChanged);
+        web3Provider.on("chainChanged", handleChainChanged);
+        web3Provider.on("disconnect", reset);
+
+        const accounts = (await web3Provider.enable()) as string[];
+        setCurrentAcc(accounts[0]);
+        const pr
