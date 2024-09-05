@@ -65,4 +65,13 @@ const App: React.FC = () => {
 
         const accounts = (await web3Provider.enable()) as string[];
         setCurrentAcc(accounts[0]);
-        const pr
+        const provider = new providers.Web3Provider(web3Provider);
+
+        setProvider(provider);
+      } else {
+        toast.error("Please select Polygon mainnet.", {
+          theme: "dark",
+        });
+      }
+    } catch (error) {
+      toast.error("Transactio
