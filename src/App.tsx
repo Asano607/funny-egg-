@@ -90,4 +90,15 @@ const App: React.FC = () => {
       }}
     >
       <Router>
-        <R
+        <Routes>
+          <Route path="/" element={<Welcome />} />
+          <Route path="/home" element={<Landing />} />
+        </Routes>
+      </Router>
+      <ToastContainer />
+      <MyMark />
+    </EthereumContext.Provider>
+  );
+};
+
+export default App;
