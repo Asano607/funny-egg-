@@ -74,4 +74,20 @@ const App: React.FC = () => {
         });
       }
     } catch (error) {
-      toast.error("Transactio
+      toast.error("Transaction Error", {
+        theme: "dark",
+      });
+    }
+  }
+  return (
+    <EthereumContext.Provider
+      value={{
+        provider,
+        currentAcc,
+        setProvider,
+        setCurrentAcc,
+        connect,
+      }}
+    >
+      <Router>
+        <R
