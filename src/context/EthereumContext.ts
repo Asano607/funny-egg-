@@ -3,4 +3,13 @@ import Web3 from "web3";
 interface IMenuContext {
   provider: any;
   setProvider: Dispatch<SetStateAction<any>>;
-  ac
+  accounts?: any;
+  web3?: any;
+  currentAcc: any;
+  setCurrentAcc: Dispatch<SetStateAction<any>>;
+  connect: any;
+}
+
+export const EthereumContext = createContext<IMenuContext>({
+  provider: [],
+  a
