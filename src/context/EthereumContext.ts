@@ -12,4 +12,12 @@ interface IMenuContext {
 
 export const EthereumContext = createContext<IMenuContext>({
   provider: [],
-  a
+  accounts: [],
+  web3: Web3 ? Web3 : null,
+  currentAcc: "",
+  setProvider: ()=>{},
+  setCurrentAcc: ()=>{},
+  connect:()=>{},
+});
+
+export const useEthContext = () => useContext(EthereumContext);
