@@ -12,4 +12,11 @@ export const AppLayout: React.FC<React.HTMLAttributes<HTMLElement>> = ({
     document.documentElement.scrollTop = 0;
   }, [isSidebar]);
 
- 
+  return (
+    <AppLayoutWrapper>
+      <Header onMenuOpen={() => setIsSidebar(true)} />
+      <AppSidebar isshow={isSidebar} onClose={() => setIsSidebar(false)} />
+      <AppContentWrapper>{children}</AppContentWrapper>
+    </AppLayoutWrapper>
+  );
+};
