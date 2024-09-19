@@ -32,4 +32,14 @@ export const AppSidebar: React.FC<SidebarProps> = ({ isshow, onClose }) => {
             >
               {item.label}
             </NavItem>
-      
+          ))}
+          <div style={{ marginTop: "40px" }}>
+            <div
+              onClick={() => {
+                connect();
+                onClose();
+              }}
+            >
+              <MintButton />
+            </div>
+       
