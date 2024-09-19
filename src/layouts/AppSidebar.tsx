@@ -9,4 +9,12 @@ import {
 } from "./styles";
 import { headerData } from "./data";
 import { MintButton } from "../modules/mint";
-import {
+import { useEthContext } from "../context/EthereumContext";
+type SidebarProps = {
+  isshow: boolean;
+  onClose: () => void;
+};
+
+export const AppSidebar: React.FC<SidebarProps> = ({ isshow, onClose }) => {
+  const { connect } = useEthContext();
+  retu
