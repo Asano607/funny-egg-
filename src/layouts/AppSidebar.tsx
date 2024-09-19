@@ -50,4 +50,15 @@ export const AppSidebar: React.FC<SidebarProps> = ({ isshow, onClose }) => {
               )
             }
           >
-            <img src="/assets/i
+            <img src="/assets/images/paper-icon.svg" alt="" />
+            Mint
+          </NavMint>
+        </SidebarNavbar>
+      </AppSidebarWrapper>
+      <AppSidebarOverLay
+        isshow={isshow ? "true" : undefined}
+        onClick={onClose}
+      />
+    </>
+  );
+};
