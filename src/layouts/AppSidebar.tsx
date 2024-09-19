@@ -17,4 +17,11 @@ type SidebarProps = {
 
 export const AppSidebar: React.FC<SidebarProps> = ({ isshow, onClose }) => {
   const { connect } = useEthContext();
-  retu
+  return (
+    <>
+      <AppSidebarWrapper isshow={isshow ? "true" : undefined}>
+        <CloseButton onClick={onClose}>&times;</CloseButton>
+        <SidebarNavbar>
+          {headerData.map((item, key) => (
+            <NavItem
+              clas
