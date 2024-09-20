@@ -15,4 +15,11 @@ type HeaderProps = {
   onMenuOpen: () => void;
 };
 
-export const Header: React.FC<HeaderProps> = ({ onMenuOpen }) 
+export const Header: React.FC<HeaderProps> = ({ onMenuOpen }) => {
+  const { connect } = useEthContext();
+  const navigate = useNavigate();
+  const [header, setHeader] = useState(false);
+  useEffect(() => {
+    window.addEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListe
