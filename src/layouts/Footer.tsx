@@ -15,4 +15,14 @@ export const Footer: React.FC = () => {
           Eggcellent NFT Club Privacy
         </a>
         <a
-          // h
+          // href="https://www.minetopia.io/terms-and-conditions"
+          href="/home"
+          // target="_blank"
+          // rel="noreferrer"
+        >
+          Eggcellent NFT Club T&C
+        </a>
+      </p>
+    </FooterWrapper>
+  );
+};
