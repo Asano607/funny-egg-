@@ -33,4 +33,12 @@ export const Header: React.FC<HeaderProps> = ({ onMenuOpen }) => {
 
   return (
     <HeaderWrapper className={header ? "header" : ""}>
-      <HeaderLogo onClic
+      <HeaderLogo onClick={() => navigate("/")}>
+        <img src="/assets/images/logo.png" alt="" />
+      </HeaderLogo>
+      <HeaderNavWrapper>
+        {headerData.map((item, key) => (
+          <NavItem
+            key={key}
+            href={item.to}
+            tar
