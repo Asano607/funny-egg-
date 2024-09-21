@@ -22,4 +22,15 @@ export const Header: React.FC<HeaderProps> = ({ onMenuOpen }) => {
   useEffect(() => {
     window.addEventListener("scroll", handleScroll);
     return () => {
-      window.removeEventListe
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
+  const handleScroll = () => {
+    if (window.scrollY > 50) setHeader(true);
+    else setHeader(false);
+  };
+
+  return (
+    <HeaderWrapper className={header ? "header" : ""}>
+      <HeaderLogo onClic
