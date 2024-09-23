@@ -53,4 +53,11 @@ export const ContactSection: React.FC = () => {
           </h1>
           <p>Join us now and be part of the revolution!</p>
           <Communities>
-            <a href="https://opensea.
+            <a href="https://opensea.io" target="_blank" rel="noreferrer">
+              <img src="/assets/images/opensea.svg" alt="" />
+            </a>
+            <a
+              href="https://discord.gg/RQDcjGqkEw"
+              target="_blank"
+              rel="noreferrer"
+            
