@@ -75,4 +75,15 @@ export const ContactSection: React.FC = () => {
               target="_blank"
               rel="noreferrer"
             >
-              <img src="/assets/images/youtube.svg" alt
+              <img src="/assets/images/youtube.svg" alt="" />
+            </a>
+          </Communities>
+        </ContactDescription>
+        <ContactImg>
+          <img src="/assets/images/chickens/N12.png" alt="" />
+        </ContactImg>
+      </ContactContent>
+      <Footer />
+    </ContactWrapper>
+  );
+};
