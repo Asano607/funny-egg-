@@ -60,4 +60,13 @@ export const Header: React.FC<HeaderProps> = ({ onMenuOpen }) => {
             )
           }
         >
-          <img src="/assets/imag
+          <img src="/assets/images/paper-icon.svg" alt="" />
+          Mint
+        </MintBtn>
+      </HeaderNavWrapper>
+      <HeaderMobileButton onClick={onMenuOpen}>
+        <img src="/assets/images/menu.svg" alt="" />
+      </HeaderMobileButton>
+    </HeaderWrapper>
+  );
+};
