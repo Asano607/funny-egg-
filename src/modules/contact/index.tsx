@@ -60,4 +60,12 @@ export const ContactSection: React.FC = () => {
               href="https://discord.gg/RQDcjGqkEw"
               target="_blank"
               rel="noreferrer"
-            
+            >
+              <img src="/assets/images/discord.svg" alt="" />
+            </a>
+            <a
+              href="https://twitter.com/EggcellentClub"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img src="/asse
