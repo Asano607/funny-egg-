@@ -46,4 +46,11 @@ export const ContactSection: React.FC = () => {
             ))}
             <br />
             <span>
-             
+              {title2.split("").map((item, key) => (
+                <b key={key}>{item}</b>
+              ))}
+            </span>
+          </h1>
+          <p>Join us now and be part of the revolution!</p>
+          <Communities>
+            <a href="https://opensea.
