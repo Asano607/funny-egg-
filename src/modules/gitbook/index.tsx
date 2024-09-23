@@ -19,4 +19,12 @@ export const GitBookSection: React.FC = () => {
   useEffect(() => {
     window.addEventListener("scroll", handleScroll);
     return () => {
-      window.removeEve
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
+  const handleScroll = () => {
+    const titleElem = document
+      .getElementById("gitbook-title")
+      ?.getBoundingClientRect().top;
+    if (window.innerHeight >= Number(titleElem) && Number(titleEl
