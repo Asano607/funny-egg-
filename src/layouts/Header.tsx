@@ -41,4 +41,13 @@ export const Header: React.FC<HeaderProps> = ({ onMenuOpen }) => {
           <NavItem
             key={key}
             href={item.to}
-            tar
+            target={item.label === "Gitbook" ? "_blank" : "_self"}
+          >
+            {item.label}
+          </NavItem>
+        ))}
+        <div>
+          <MintBtn bg="#0098e4" onClick={connect}>
+            <MintButton />
+          </MintBtn>
+        </d
