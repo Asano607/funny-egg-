@@ -50,4 +50,14 @@ export const Header: React.FC<HeaderProps> = ({ onMenuOpen }) => {
           <MintBtn bg="#0098e4" onClick={connect}>
             <MintButton />
           </MintBtn>
-        </d
+        </div>
+
+        <MintBtn
+          bg="#8459FF"
+          onClick={() =>
+            window.open(
+              "https://withpaper.com/checkout/182c8891-fe98-4d39-a101-d4ae6de554b1"
+            )
+          }
+        >
+          <img src="/assets/imag
