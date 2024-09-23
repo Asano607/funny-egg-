@@ -37,4 +37,13 @@ export const ContactSection: React.FC = () => {
       <ContactContent>
         <ContactDescription>
           <h1 id="contact-title" className={anim ? "anim" : ""}>
-            {title1.spli
+            {title1.split("").map((item, key) => (
+              <b key={key}>{item}</b>
+            ))}
+            &nbsp;
+            {title3.split("").map((item, key) => (
+              <b key={key}>{item}</b>
+            ))}
+            <br />
+            <span>
+             
