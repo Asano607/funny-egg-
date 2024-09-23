@@ -10,4 +10,13 @@ import {
 } from "./styles";
 
 export const GitBookSection: React.FC = () => {
-  const title1 
+  const title1 = "EGGCELENT";
+  const title2 = "PROJECT";
+  const title3 = "NET";
+  const title4 = "COLLECTION";
+  const [anim, setAnim] = useState(false);
+
+  useEffect(() => {
+    window.addEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEve
