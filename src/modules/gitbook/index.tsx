@@ -27,4 +27,15 @@ export const GitBookSection: React.FC = () => {
     const titleElem = document
       .getElementById("gitbook-title")
       ?.getBoundingClientRect().top;
-    if (window.innerHeight >= Number(titleElem) && Number(titleEl
+    if (window.innerHeight >= Number(titleElem) && Number(titleElem) >= 0) {
+      setAnim(true);
+    } else {
+      setAnim(false);
+    }
+  };
+  return (
+    <GitbookWrapper>
+      <GitbookContent>
+        <GitbookDescription>
+          <h1 id="gitbook-title" className={anim ? "anim" : ""}>
+            {title1.split(""
