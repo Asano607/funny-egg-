@@ -68,4 +68,11 @@ export const ContactSection: React.FC = () => {
               target="_blank"
               rel="noreferrer"
             >
-              <img src="/asse
+              <img src="/assets/images/twitter.svg" alt="" />
+            </a>
+            <a
+              href="https://www.youtube.com/@EggcellentClub"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <img src="/assets/images/youtube.svg" alt
