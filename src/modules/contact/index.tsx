@@ -25,4 +25,16 @@ export const ContactSection: React.FC = () => {
     const titleElem = document
       .getElementById("contact-title")
       ?.getBoundingClientRect().top;
-    if (window.innerHeight >= Number(titleElem) && Number(titleElem) >= 0) 
+    if (window.innerHeight >= Number(titleElem) && Number(titleElem) >= 0) {
+      setAnim(true);
+    } else {
+      setAnim(false);
+    }
+  };
+
+  return (
+    <ContactWrapper id="contact">
+      <ContactContent>
+        <ContactDescription>
+          <h1 id="contact-title" className={anim ? "anim" : ""}>
+            {title1.spli
