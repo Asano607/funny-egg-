@@ -55,4 +55,10 @@ export const GitBookSection: React.FC = () => {
                 <b key={key}>{item}</b>
               ))}
             </span>
-          <
+          </h1>
+          <p>
+            Eggcellent NFT Club is the latest innovation of Minetopia NFT Mining
+            Club. Sabah, Malaysia, has been finalized as the location for this
+            stage 2 project.
+            <br />
+            Taking the increa
