@@ -38,4 +38,13 @@ export const GitBookSection: React.FC = () => {
       <GitbookContent>
         <GitbookDescription>
           <h1 id="gitbook-title" className={anim ? "anim" : ""}>
-            {title1.split(""
+            {title1.split("").map((item, key) => (
+              <b key={key}>{item}</b>
+            ))}
+            &nbsp;
+            {title2.split("").map((item, key) => (
+              <b key={key}>{item}</b>
+            ))}
+            <br />
+            <span>
+              {ti
