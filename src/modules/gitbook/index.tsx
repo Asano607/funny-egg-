@@ -88,4 +88,14 @@ export const GitBookSection: React.FC = () => {
               href="https://twitter.com/EggcellentClub"
               target="_blank"
             >
-              Check T
+              Check Twitter
+            </GitbookButton>
+          </GitbookButtonGroup>
+        </GitbookDescription>
+        <GitbookImg>
+          <img src="/assets/images/chickens/N1.png" alt="" />
+        </GitbookImg>
+      </GitbookContent>
+    </GitbookWrapper>
+  );
+};
