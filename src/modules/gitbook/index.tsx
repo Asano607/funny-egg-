@@ -47,4 +47,12 @@ export const GitBookSection: React.FC = () => {
             ))}
             <br />
             <span>
-              {ti
+              {title3.split("").map((item, key) => (
+                <b key={key}>{item}</b>
+              ))}
+              &nbsp;
+              {title4.split("").map((item, key) => (
+                <b key={key}>{item}</b>
+              ))}
+            </span>
+          <
