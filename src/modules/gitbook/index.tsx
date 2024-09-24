@@ -70,4 +70,13 @@ export const GitBookSection: React.FC = () => {
             <a
               href="https://eggcellent.gitbook.io/docs/"
               target="_blank"
-         
+              rel="noreferrer"
+            >
+              Read More
+            </a>
+          </p>
+          <GitbookButtonGroup>
+            <GitbookButton
+              className="join"
+              href="https://discord.gg/RQDcjGqkEw"
+              target="_b
