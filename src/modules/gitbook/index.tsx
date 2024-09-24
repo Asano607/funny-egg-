@@ -64,4 +64,10 @@ export const GitBookSection: React.FC = () => {
             Taking the increasing demand for quality and nutrient-rich chicken
             eggs into account, Eggcellent has decided to begin its production
             with commercial eggs and expand to organic eggs after several
-            initial months. Through this business, we 
+            initial months. Through this business, we aim to offer
+            locally-produced premium quality chicken eggs produced by
+            ethically-raised and well-fed Chicken Layers…{" "}
+            <a
+              href="https://eggcellent.gitbook.io/docs/"
+              target="_blank"
+         
