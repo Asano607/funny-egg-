@@ -79,4 +79,13 @@ export const GitBookSection: React.FC = () => {
             <GitbookButton
               className="join"
               href="https://discord.gg/RQDcjGqkEw"
-              target="_b
+              target="_blank"
+            >
+              Join Discord
+            </GitbookButton>
+            <GitbookButton
+              className="check"
+              href="https://twitter.com/EggcellentClub"
+              target="_blank"
+            >
+              Check T
