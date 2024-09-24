@@ -61,4 +61,7 @@ export const GitBookSection: React.FC = () => {
             Club. Sabah, Malaysia, has been finalized as the location for this
             stage 2 project.
             <br />
-            Taking the increa
+            Taking the increasing demand for quality and nutrient-rich chicken
+            eggs into account, Eggcellent has decided to begin its production
+            with commercial eggs and expand to organic eggs after several
+            initial months. Through this business, we 
