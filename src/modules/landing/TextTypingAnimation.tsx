@@ -18,4 +18,11 @@ export const TextTypingAnimation: React.FC<Props> = ({ texts, className }) => {
       const isEmptyDisplay = displayedTextRef.current === "";
       // to extra delay in order to show fully text
       const shouldDelayNextProcess =
-        isDelete && displayedTextRef.current.length === texts[textInde
+        isDelete && displayedTextRef.current.length === texts[textIndex].length;
+
+      displayedTextRef.current = texts[textIndex].substr(0, charIndex);
+
+      timeoutRef.current = setTimeout(
+        () => {
+          if (isDelete && isEmptyDisplay) {
+            // when finish the deletion of current text, then start displayi
