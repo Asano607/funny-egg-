@@ -13,4 +13,9 @@ export const TextTypingAnimation: React.FC<Props> = ({ texts, className }) => {
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
   const displayedTextRef = useRef("");
 
-  useEffect(
+  useEffect(() => {
+    if (texts?.length !== 0) {
+      const isEmptyDisplay = displayedTextRef.current === "";
+      // to extra delay in order to show fully text
+      const shouldDelayNextProcess =
+        isDelete && displayedTextRef.current.length === texts[textInde
