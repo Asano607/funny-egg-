@@ -36,4 +36,11 @@ export const TextTypingAnimation: React.FC<Props> = ({ texts, className }) => {
             displayedTextRef.current === texts[textIndex]
           ) {
             // if the current text is displayed fully OR on deletion process,
-            // then decrease sub-string index of current text to 
+            // then decrease sub-string index of current text to start deletion process
+            // setIsDelete(true);
+            // setCharIndex((prevSubIndex) =>
+            //   prevSubIndex !== -1 ? prevSubIndex - 1 : 0
+            // );
+          } else if (
+            !isDelete &&
+            displayedTextRef.cur
