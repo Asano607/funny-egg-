@@ -59,4 +59,16 @@ export const TextTypingAnimation: React.FC<Props> = ({ texts, className }) => {
     }
 
     return () => {
-      if (timeoutRef.curren
+      if (timeoutRef.current) {
+        clearTimeout(timeoutRef.current);
+      }
+    };
+  }, [texts, charIndex, textIndex, isDelete]);
+
+  return (
+    <TypeWrapper className={className}>
+      {displayedTextRef.current}
+      <span className="cursor">|</span>
+    </TypeWrapper>
+  );
+};
