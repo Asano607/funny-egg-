@@ -48,4 +48,15 @@ export const TextTypingAnimation: React.FC<Props> = ({ texts, className }) => {
             // if it is not on deletion process and the full text has not been displayed yet
             // then increase sub-string index of current text
             setCharIndex((prevCharIndex) =>
-              prevCha
+              prevCharIndex + 1 <= texts[textIndex].length
+                ? prevCharIndex + 1
+                : 0
+            );
+          }
+        },
+        shouldDelayNextProcess ? 1500 : 150 - Math.random() * 100
+      );
+    }
+
+    return () => {
+      if (timeoutRef.curren
