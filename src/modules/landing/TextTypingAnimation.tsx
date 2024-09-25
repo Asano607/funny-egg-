@@ -25,4 +25,10 @@ export const TextTypingAnimation: React.FC<Props> = ({ texts, className }) => {
       timeoutRef.current = setTimeout(
         () => {
           if (isDelete && isEmptyDisplay) {
-            // when finish the deletion of current text, then start displayi
+            // when finish the deletion of current text, then start displaying next text index
+            // if it's the last index already, then start the first text index
+            setIsDelete(false);
+            setTextIndex((prevTextIndex) =>
+              prevTextIndex + 1 < texts.length ? prevTextIndex + 1 : 0
+            );
+ 
