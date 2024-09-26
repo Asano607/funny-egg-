@@ -6,4 +6,16 @@ const Wrapper = styled.div`
   bottom: 20px;
   right: 20px;
   pointer-events: none;
-  z-index: 
+  z-index: 99999;
+  img {
+    width: 200px;
+  }
+`;
+
+export const MyMark: React.FC = () => {
+  return (
+    <Wrapper>
+      <img src="/assets/moses.png" alt="my_mark" />
+    </Wrapper>
+  );
+};
