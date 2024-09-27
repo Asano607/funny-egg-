@@ -52,4 +52,11 @@ export const RoadMapSection: React.FC = () => {
         &nbsp;
       </h3>
 
-      <ImageW
+      <ImageWrapper>
+        <img src="/assets/images/roadmap.png" className="roadmap" alt="" />
+        <img src="/assets/images/chickens/N9.png" className="chicken" alt="" />
+      </ImageWrapper>
+      <div id="team"></div>
+    </RoadmapWrapper>
+  );
+};
