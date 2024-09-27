@@ -7,4 +7,16 @@ export const teams = [
   {
     name: "CHUY",
     role: "Co-Founder (Marketing)",
-    image: "/assets/images/team/
+    image: "/assets/images/team/Chuy.png",
+  },
+  {
+    name: "Tommy",
+    role: "Team (Sales)",
+    image: "/assets/images/team/Tommy.png",
+  },
+  {
+    name: "Jordan",
+    role: "Team (Poultry Expert)",
+    image: "/assets/images/team/Jordan.png",
+  },
+];
