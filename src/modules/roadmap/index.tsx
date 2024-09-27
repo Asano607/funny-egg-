@@ -31,4 +31,14 @@ export const RoadMapSection: React.FC = () => {
       <h1 id="roadmap-title" className={anim ? "anim" : ""}>
         {title1.split("").map((item, key) => (
           <b key={key}>{item}</b>
-     
+        ))}
+      </h1>
+      <h3>
+        {title2.split("").map((item, key) => (
+          <b key={key}>{item}</b>
+        ))}
+        &nbsp;
+        {title3.split("").map((item, key) => (
+          <b key={key}>{item}</b>
+        ))}
+        &nbsp
