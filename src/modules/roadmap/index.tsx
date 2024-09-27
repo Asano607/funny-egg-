@@ -41,4 +41,15 @@ export const RoadMapSection: React.FC = () => {
         {title3.split("").map((item, key) => (
           <b key={key}>{item}</b>
         ))}
-        &nbsp
+        &nbsp;
+        {title4.split("").map((item, key) => (
+          <b key={key}>{item}</b>
+        ))}
+        &nbsp;
+        {title5.split("").map((item, key) => (
+          <b key={key}>{item}</b>
+        ))}
+        &nbsp;
+      </h3>
+
+      <ImageW
