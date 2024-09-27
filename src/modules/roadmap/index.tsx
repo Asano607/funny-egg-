@@ -21,4 +21,14 @@ export const RoadMapSection: React.FC = () => {
       .getElementById("roadmap-title")
       ?.getBoundingClientRect().top;
     if (window.innerHeight >= Number(titleElem) && Number(titleElem) >= 0) {
-      setAnim(t
+      setAnim(true);
+    } else {
+      setAnim(false);
+    }
+  };
+  return (
+    <RoadmapWrapper id="roadmap">
+      <h1 id="roadmap-title" className={anim ? "anim" : ""}>
+        {title1.split("").map((item, key) => (
+          <b key={key}>{item}</b>
+     
