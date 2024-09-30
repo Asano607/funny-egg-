@@ -11,4 +11,9 @@ html {
 
 body {
   margin: 0;
-  font-family: -apple-system, Blink
+  font-family: -apple-system, BlinkMacSystemFont, "Anton", "Segoe UI", "Roboto",
+    "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  /* filson-soft,Segoe UI,Helvetica,sans-serif */
+  -webkit-font-smoothing: antialiased;
+  -moz
