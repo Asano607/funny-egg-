@@ -16,4 +16,20 @@ body {
     sans-serif;
   /* filson-soft,Segoe UI,Helvetica,sans-serif */
   -webkit-font-smoothing: antialiased;
-  -moz
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  transition: all 0.3s ease-in-out;
+  font-family: filson-soft;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+h1,
+h2,
+h3
