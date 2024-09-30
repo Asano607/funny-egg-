@@ -18,4 +18,14 @@ export const TeamSection: React.FC = () => {
     const titleElem = document
       .getElementById("team-title")
       ?.getBoundingClientRect().top;
-    if (window.innerHeight >= Number(titleElem) && Number(titleElem) 
+    if (window.innerHeight >= Number(titleElem) && Number(titleElem) >= 0) {
+      setAnim(true);
+    } else {
+      setAnim(false);
+    }
+  };
+  return (
+    <TeamWrapper>
+      <TeamTitle id="team-title" className={anim ? "anim" : ""}>
+        {title1.split("").map((item, key) => (
+          
