@@ -38,4 +38,13 @@ export const TeamSection: React.FC = () => {
 
       <TeamMembers>
         {teams.map((item, key) => (
-      
+          <TeamMemberItem key={key}>
+            <img src={item.image} alt="" />
+            <h3>{item.name}</h3>
+            <p>{item.role}</p>
+          </TeamMemberItem>
+        ))}
+      </TeamMembers>
+    </TeamWrapper>
+  );
+};
