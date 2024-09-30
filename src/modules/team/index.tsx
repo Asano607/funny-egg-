@@ -28,4 +28,14 @@ export const TeamSection: React.FC = () => {
     <TeamWrapper>
       <TeamTitle id="team-title" className={anim ? "anim" : ""}>
         {title1.split("").map((item, key) => (
-          
+          <b key={key}>{item}</b>
+        ))}
+        &nbsp;
+        {title2.split("").map((item, key) => (
+          <b key={key}>{item}</b>
+        ))}
+      </TeamTitle>
+
+      <TeamMembers>
+        {teams.map((item, key) => (
+      
