@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "filson-soft";
+  src: url("fonts/filson-soft.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, Blink
