@@ -3,4 +3,11 @@ import { TeamMemberItem, TeamMembers, TeamTitle, TeamWrapper } from "./styles";
 import { teams } from "./data";
 
 export const TeamSection: React.FC = () => {
-  const title1 =
+  const title1 = "TEAM";
+  const title2 = "PROFILE";
+  const [anim, setAnim] = useState(false);
+
+  useEffect(() => {
+    window.addEventListener("scroll", handleScroll);
+    return () => {
+      window.removeEventListener("scroll", handleScro
