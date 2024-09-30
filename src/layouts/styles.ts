@@ -21,4 +21,21 @@ export const HeaderWrapper = styled.div`
     backdrop-filter: blur(10px);
     box-shadow: 0 0 10px 10px #000000a0;
   }
-  @media screen and 
+  @media screen and (max-width: 768px) {
+    padding: 20px;
+    height: 75px;
+  }
+`;
+
+export const HeaderLogo = styled.div`
+  cursor: pointer;
+  img {
+    width: 100%;
+  }
+  width: 70px;
+  @media screen and (max-width: 768px) {
+    width: 40px;
+  }
+`;
+
+export const HeaderN
