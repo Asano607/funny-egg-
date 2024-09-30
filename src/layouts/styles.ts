@@ -10,4 +10,15 @@ export const HeaderWrapper = styled.div`
   height: 117px;
   display: flex;
   align-items: center;
-  justify-co
+  justify-content: space-between;
+  top: 0;
+  left: 0;
+  z-index: 10;
+  padding: 0 95px;
+  background-color: transparent;
+  &.header {
+    background-color: #ffffff40;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 10px 10px #000000a0;
+  }
+  @media screen and 
