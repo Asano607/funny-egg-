@@ -132,4 +132,16 @@ export const FooterWrapper = styled.div`
     @media screen and (max-width: 525px) {
       &:last-child {
         margin-left: 0;
-   
+      }
+    }
+  }
+`;
+
+export const AppSidebarWrapper = styled.div<{ isshow: string | undefined }>`
+  color: #fff;
+  position: fixed;
+  z-index: 12;
+  max-width: 430px;
+  width: 100%;
+  opacity: ${({ isshow }) => (isshow ? 1 : 0)};
+  visibility: ${({ isshow
