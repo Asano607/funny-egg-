@@ -151,4 +151,15 @@ export const AppSidebarWrapper = styled.div<{ isshow: string | undefined }>`
   height: 100vh;
   @media screen and (max-width: 500px) {
     width: 50%;
-    right: ${({
+    right: ${({ isshow }) => (isshow ? "0px" : "calc(-50% + 5px)")};
+  }
+`;
+
+export const AppSidebarOverLay = styled.div<{ isshow: string | undefined }>`
+  position: fixed;
+  z-index: 11;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+  background-color: #00000
