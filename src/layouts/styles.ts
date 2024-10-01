@@ -38,4 +38,17 @@ export const HeaderLogo = styled.div`
   }
 `;
 
-export const HeaderN
+export const HeaderNavWrapper = styled.div`
+  display: flex;
+  align-items: center;
+  @media screen and (max-width: 1440px) {
+    display: none;
+  }
+`;
+
+export const NavItem = styled.a`
+  cursor: pointer;
+  font-size: 24px;
+  text-decoration: none;
+  font-weight: 700;
+  col
