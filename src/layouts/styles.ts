@@ -66,4 +66,16 @@ export const NavItem = styled.a`
   }
 `;
 
-export const MintButton = styled.div<{ b
+export const MintButton = styled.div<{ bg: string }>`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  background-color: ${({ bg }) => bg};
+  width: 144px;
+  height: 57px;
+  border-radius: 57px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  marg
