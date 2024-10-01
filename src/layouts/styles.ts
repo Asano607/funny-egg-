@@ -106,4 +106,18 @@ export const HeaderMobileButton = styled.div`
   }
 `;
 
-export const FooterWrappe
+export const FooterWrapper = styled.div`
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  padding: 50px 0;
+  font-size: 20px;
+  p {
+    justify-content: center;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+  a {
+    white-
