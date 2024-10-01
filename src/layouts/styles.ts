@@ -144,4 +144,11 @@ export const AppSidebarWrapper = styled.div<{ isshow: string | undefined }>`
   max-width: 430px;
   width: 100%;
   opacity: ${({ isshow }) => (isshow ? 1 : 0)};
-  visibility: ${({ isshow
+  visibility: ${({ isshow }) => (isshow ? "visible" : "hidden")};
+  right: ${({ isshow }) => (isshow ? "0px" : "-435px")};
+  background-color: #8459ff;
+  box-shadow: 0 0 10px 5px #00000080;
+  height: 100vh;
+  @media screen and (max-width: 500px) {
+    width: 50%;
+    right: ${({
