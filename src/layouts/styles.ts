@@ -51,4 +51,19 @@ export const NavItem = styled.a`
   font-size: 24px;
   text-decoration: none;
   font-weight: 700;
-  col
+  color: #000;
+  &.sidebar {
+    width: fit-content;
+    font-size: 22px;
+    color: #fff;
+  }
+  &:not(:first-child) {
+    margin-left: 80px;
+    &.sidebar {
+      margin-left: 0;
+      margin-top: 40px;
+    }
+  }
+`;
+
+export const MintButton = styled.div<{ b
