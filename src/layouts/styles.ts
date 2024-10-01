@@ -78,4 +78,17 @@ export const MintButton = styled.div<{ bg: string }>`
   font-size: 20px;
   font-weight: 700;
   cursor: pointer;
-  marg
+  margin-left: 50px;
+  img {
+    margin-right: 10px;
+    height: 20px;
+  }
+`;
+
+export const HeaderMobileButton = styled.div`
+  display: none;
+  @media screen and (max-width: 1440px) {
+    cursor: pointer;
+    display: flex;
+    width: 62px;
+    height: 62px;
