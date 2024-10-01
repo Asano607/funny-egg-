@@ -120,4 +120,16 @@ export const FooterWrapper = styled.div`
     text-align: center;
   }
   a {
-    white-
+    white-space: nowrap;
+    color: #fff;
+    text-decoration: none;
+    &:hover {
+      text-decoration: underline;
+    }
+    &:last-child {
+      margin-left: 14px;
+    }
+    @media screen and (max-width: 525px) {
+      &:last-child {
+        margin-left: 0;
+   
