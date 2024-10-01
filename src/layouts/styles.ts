@@ -92,3 +92,18 @@ export const HeaderMobileButton = styled.div`
     display: flex;
     width: 62px;
     height: 62px;
+    align-items: center;
+    justify-content: center;
+    background-color: #000;
+    border-radius: 50%;
+    img {
+      width: 30px;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    width: 50px;
+    height: 50px;
+  }
+`;
+
+export const FooterWrappe
