@@ -162,4 +162,14 @@ export const AppSidebarOverLay = styled.div<{ isshow: string | undefined }>`
   height: 100vh;
   top: 0;
   left: 0;
-  background-color: #00000
+  background-color: #00000060;
+  opacity: ${({ isshow }) => (isshow ? 1 : 0)};
+  visibility: ${({ isshow }) => (isshow ? "visible" : "hidden")};
+`;
+
+export const AppContentWrapper = styled.div``;
+
+export const CloseButton = styled.div`
+  font-size: 40px;
+  width: 50px;
+  position
