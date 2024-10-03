@@ -172,4 +172,18 @@ export const AppContentWrapper = styled.div``;
 export const CloseButton = styled.div`
   font-size: 40px;
   width: 50px;
-  position
+  position: absolute;
+  cursor: pointer;
+  right: 16px;
+  top: 16px;
+  height: 50px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+`;
+
+export const SidebarNavbar = styled.div`
+  padding: 100px 30px;
+  display: flex;
+  flex-dire
