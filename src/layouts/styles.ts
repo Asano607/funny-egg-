@@ -186,4 +186,19 @@ export const CloseButton = styled.div`
 export const SidebarNavbar = styled.div`
   padding: 100px 30px;
   display: flex;
-  flex-dire
+  flex-direction: column;
+`;
+
+export const NavMint = styled.div`
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  text-decoration: none;
+  font-weight: 700;
+  img {
+    height: 20px;
+    margin-right: 15px;
+  }
+  margin-top: 40px;
+`;
