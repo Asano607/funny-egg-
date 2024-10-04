@@ -95,4 +95,19 @@ export const ContactImg = styled.div`
 `;
 
 export const Communities = styled.div`
-  display:
+  display: flex;
+  margin-top: 30px;
+  a {
+    text-decoration: none;
+    &:not(:last-child) {
+      margin-right: 20px;
+    }
+    img {
+      width: 48px;
+      height: 48px;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    justify-content: center;
+  }
+`;
