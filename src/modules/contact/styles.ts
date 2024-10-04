@@ -46,4 +46,19 @@ export const ContactDescription = styled.div`
       transform: rotate(70deg) scale(0);
     }
     50% {
-     
+      transform: rotate(-10deg) scale(1);
+    }
+    75% {
+      transform: rotate(10deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+  p {
+    font-size: 26px;
+    color: #fff;
+    font-weight: 700;
+    max-width: 890px;
+    width: 100%;
+    l
