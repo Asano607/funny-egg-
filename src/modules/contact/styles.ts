@@ -16,4 +16,17 @@ export const ContactContent = styled.div`
   display: flex;
   align-items: center;
   width: 90%;
-  margin: aut
+  margin: auto;
+  justify-content: space-between;
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+    text-align: center;
+  }
+`;
+
+export const ContactDescription = styled.div`
+  h1 {
+    font-size: 100px;
+    font-weight: 700;
+    color: #fff;
+ 
