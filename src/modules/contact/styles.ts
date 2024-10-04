@@ -76,4 +76,23 @@ export const ContactDescription = styled.div`
       font-size: 20px;
     }
   }
-  @media screen and (max-w
+  @media screen and (max-width: 768px) {
+    h1 {
+      font-size: 44px;
+    }
+    p {
+      font-size: 15px;
+    }
+  }
+`;
+
+export const ContactImg = styled.div`
+  img {
+    width: 100%;
+  }
+  max-width: 450px;
+  width: 100%;
+`;
+
+export const Communities = styled.div`
+  display:
