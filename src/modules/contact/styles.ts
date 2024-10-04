@@ -61,4 +61,19 @@ export const ContactDescription = styled.div`
     font-weight: 700;
     max-width: 890px;
     width: 100%;
-    l
+    line-height: 180%;
+  }
+  @media screen and (max-width: 1240px) {
+    h1 {
+      font-size: 90px;
+    }
+  }
+  @media screen and (max-width: 1024px) {
+    h1 {
+      font-size: 70px;
+    }
+    p {
+      font-size: 20px;
+    }
+  }
+  @media screen and (max-w
