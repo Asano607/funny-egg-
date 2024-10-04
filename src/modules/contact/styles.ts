@@ -29,4 +29,21 @@ export const ContactDescription = styled.div`
     font-size: 100px;
     font-weight: 700;
     color: #fff;
- 
+    span {
+      color: #ffdd00;
+    }
+    &.anim {
+      b {
+        animation: anim 2s ease-in-out;
+      }
+    }
+    b {
+      display: inline-block;
+    }
+  }
+  @keyframes anim {
+    0% {
+      transform: rotate(70deg) scale(0);
+    }
+    50% {
+     
