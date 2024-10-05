@@ -4,4 +4,13 @@ export const GitbookWrapper = styled.div`
   padding: 100px 0;
   background: url("/assets/images/rect6.png") no-repeat,
     url("/assets/images/rect2.png") no-repeat,
-    url("/assets/images/rect4.png") no-repeat, 
+    url("/assets/images/rect4.png") no-repeat, #fbf2ff;
+  background-position: 50px 50px, 100% 80px, 45% 100%;
+  background-size: 20%, 30%, 25%;
+  @media screen and (max-width: 768px) {
+    background-position: 50px 50px, 100% 150px, 45% 70%;
+    background-size: 20%, 30%, 70%;
+  }
+`;
+
+export const Gitbo
