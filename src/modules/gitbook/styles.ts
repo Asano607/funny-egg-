@@ -13,4 +13,16 @@ export const GitbookWrapper = styled.div`
   }
 `;
 
-export const Gitbo
+export const GitbookContent = styled.div`
+  display: flex;
+  width: 90%;
+  margin: auto;
+  justify-content: space-between;
+  align-items: center;
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+    text-align: center;
+  }
+`;
+
+export const GitbookDescriptio
