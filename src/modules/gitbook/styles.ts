@@ -25,4 +25,21 @@ export const GitbookContent = styled.div`
   }
 `;
 
-export const GitbookDescriptio
+export const GitbookDescription = styled.div`
+  font-weight: 700;
+  h1 {
+    font-size: 70px;
+    color: #000;
+    span {
+      color: #8459ff;
+    }
+    &.anim {
+      b {
+        animation: anim 2s ease-in-out;
+      }
+    }
+    b {
+      display: inline-block;
+    }
+  }
+  @keyframes a
