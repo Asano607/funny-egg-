@@ -54,4 +54,21 @@ export const RoadmapWrapper = styled.div`
       font-size: 30px;
     }
   }
-  @media screen and (max-width: 768px)
+  @media screen and (max-width: 768px) {
+    padding: 75px 0;
+    & > * {
+      width: 98%;
+      margin: auto;
+    }
+    h1 {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+  }
+  @media screen and (max-width: 640px) {
+    h3 {
+      font-size: 24px;
+    }
+    h1,
+    h3 {
+      pa
