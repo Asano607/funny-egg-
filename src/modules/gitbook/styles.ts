@@ -120,4 +120,16 @@ export const GitbookButtonGroup = styled.div`
 
 export const GitbookButton = styled.a`
   height: 68px;
-  cu
+  cursor: pointer;
+  text-decoration: none;
+  border-radius: 60px;
+  width: 210px;
+  display: flex;
+  margin-top: 30px;
+  align-items: center;
+  font-weight: 700;
+  font-size: 22px;
+  justify-content: center;
+  &.join {
+    background: #ffc807;
+    color: #000;
