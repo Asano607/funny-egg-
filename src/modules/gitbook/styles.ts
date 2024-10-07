@@ -42,4 +42,20 @@ export const GitbookDescription = styled.div`
       display: inline-block;
     }
   }
-  @keyframes a
+  @keyframes anim {
+    0% {
+      transform: rotate(70deg) scale(0);
+    }
+    50% {
+      transform: rotate(-10deg) scale(1);
+    }
+    75% {
+      transform: rotate(10deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+  p {
+    margin-top: 30px;
+    max-wi
