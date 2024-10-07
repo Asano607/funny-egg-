@@ -39,4 +39,19 @@ export const RoadmapWrapper = styled.div`
       transform: rotate(-10deg) scale(1);
     }
     75% {
-      transform: rotate(
+      transform: rotate(10deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+  @media screen and (max-width: 1024px) {
+    h1 {
+      font-size: 60px;
+      margin-bottom: 30px;
+    }
+    h3 {
+      font-size: 30px;
+    }
+  }
+  @media screen and (max-width: 768px)
