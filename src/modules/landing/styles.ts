@@ -10,4 +10,17 @@ export const TypeWrapper = styled.span`
       color: #f92672;
     }
     to {
-     
+      color: transparent;
+    }
+  }
+  .cursor {
+    font-size: 30px !important;
+    animation: blinking 0.8s infinite;
+  }
+  @media screen and (max-width: 425px) {
+    font-size: 20px !important;
+    .cursor {
+      font-size: 20px !important;
+    }
+  }
+`;
