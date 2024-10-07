@@ -89,4 +89,22 @@ export const GitbookDescription = styled.div`
   }
   @media screen and (max-width: 600px) {
     h1 {
- 
+      font-size: 26px;
+    }
+    p {
+      font-size: 17px;
+    }
+  }
+`;
+
+export const GitbookImg = styled.div`
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  img {
+    max-width: 440px;
+    width: 100%;
+  }
+`;
+
+export const GitbookButtonGroup = sty
