@@ -100,4 +100,19 @@ export const ImageWrapper = styled.div`
     img.chicken {
       width: 200px;
       top: -230px;
-    
+    }
+  }
+  @media screen and (max-width: 640px) {
+    margin-top: 10px;
+    img.chicken {
+      width: 100px;
+      top: -110px;
+    }
+  }
+  @media screen and (max-width: 450px) {
+    text-align: center;
+    img.chicken {
+      display: none;
+    }
+  }
+`;
