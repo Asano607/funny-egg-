@@ -71,4 +71,19 @@ export const RoadmapWrapper = styled.div`
     }
     h1,
     h3 {
-      pa
+      padding-left: 0;
+    }
+  }
+  @media screen and (max-width: 450px) {
+    text-align: center;
+    h3 {
+      font-size: 20px;
+    }
+  }
+`;
+
+export const ImageWrapper = styled.div`
+  position: relative;
+  margin-top: 20px;
+  img.roadmap {
+    border: 8px sol
