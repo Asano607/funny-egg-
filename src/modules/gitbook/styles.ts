@@ -133,3 +133,18 @@ export const GitbookButton = styled.a`
   &.join {
     background: #ffc807;
     color: #000;
+    margin-right: 20px;
+  }
+  &.check {
+    color: #895df7;
+    background-color: transparent;
+    border: 1px solid #895df7;
+  }
+  @media screen and (max-width: 600px) {
+    width: 100%;
+    margin-top: 10px;
+    &.join {
+      margin-right: 0;
+    }
+  }
+`;
