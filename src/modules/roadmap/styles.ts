@@ -86,4 +86,18 @@ export const ImageWrapper = styled.div`
   position: relative;
   margin-top: 20px;
   img.roadmap {
-    border: 8px sol
+    border: 8px solid #8459ff;
+    border-radius: 40px;
+    width: 100%;
+  }
+  img.chicken {
+    position: absolute;
+    width: 250px;
+    right: 0;
+    top: -280px;
+  }
+  @media screen and (max-width: 768px) {
+    img.chicken {
+      width: 200px;
+      top: -230px;
+    
