@@ -58,4 +58,19 @@ export const GitbookDescription = styled.div`
   }
   p {
     margin-top: 30px;
-    max-wi
+    max-width: 720px;
+    width: 100%;
+    font-size: 24px;
+    color: #000;
+    line-height: 200%;
+  }
+  @media screen and (max-width: 1240px) {
+    h1 {
+      font-size: 55px;
+    }
+    p {
+      font-size: 22px;
+      max-width: 600px;
+    }
+  }
+  @media screen and 
