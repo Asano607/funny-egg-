@@ -10,4 +10,19 @@ export const RoadmapWrapper = styled.div`
   h1 {
     font-size: 80px;
     font-weight: 700;
-    padding-le
+    padding-left: 30px;
+    margin-bottom: 50px;
+    &.anim {
+      b {
+        animation: anim 2s ease-in-out;
+      }
+    }
+    b {
+      display: inline-block;
+    }
+  }
+  h3 {
+    padding-left: 30px;
+    font-size: 48px;
+    font-weight: 700;
+    color: #8459ff;
