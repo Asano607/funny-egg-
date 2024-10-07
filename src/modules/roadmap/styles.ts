@@ -26,3 +26,17 @@ export const RoadmapWrapper = styled.div`
     font-size: 48px;
     font-weight: 700;
     color: #8459ff;
+    b {
+      animation: anim 2s ease-in-out;
+      display: inline-block;
+    }
+  }
+  @keyframes anim {
+    0% {
+      transform: rotate(70deg) scale(0);
+    }
+    50% {
+      transform: rotate(-10deg) scale(1);
+    }
+    75% {
+      transform: rotate(
