@@ -107,4 +107,17 @@ export const GitbookImg = styled.div`
   }
 `;
 
-export const GitbookButtonGroup = sty
+export const GitbookButtonGroup = styled.div`
+  display: flex;
+  align-items: center;
+  @media screen and (max-width: 768px) {
+    justify-content: center;
+  }
+  @media screen and (max-width: 600px) {
+    flex-direction: column;
+  }
+`;
+
+export const GitbookButton = styled.a`
+  height: 68px;
+  cu
