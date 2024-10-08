@@ -27,3 +27,20 @@ export const TeamTitle = styled.div`
     font-size: 30px;
     margin-bottom: 20px;
   }
+  @keyframes anim {
+    0% {
+      transform: rotate(70deg) scale(0);
+    }
+    50% {
+      transform: rotate(-10deg) scale(1);
+    }
+    75% {
+      transform: rotate(10deg);
+    }
+    100% {
+      transform: rotate(0deg);
+    }
+  }
+`;
+
+export const TeamMembe
