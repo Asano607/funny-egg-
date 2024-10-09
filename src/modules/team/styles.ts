@@ -66,4 +66,20 @@ export const TeamMemberItem = styled.div`
   img {
     width: 295px;
     height: 295px;
-    border: 5px sol
+    border: 5px solid #8459ff;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 50px;
+  }
+  h3 {
+    font-size: 28px;
+    color: #000;
+    font-weight: 900;
+    margin-bottom: 30px;
+  }
+  p {
+    font-weight: 700;
+    font-size: 20px;
+    color: #8459ff;
+  }
+`;
