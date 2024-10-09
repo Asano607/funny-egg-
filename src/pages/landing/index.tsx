@@ -12,4 +12,14 @@ import {
   Animbar,
 } from "./styles";
 
-import { AppLayout } from "../
+import { AppLayout } from "../../layouts/AppLayout";
+import {
+  ContactSection,
+  GitBookSection,
+  RoadMapSection,
+  TeamSection,
+  TextTypingAnimation,
+} from "../../modules";
+
+import { GitbookButton } from "../../modules/gitbook/styles";
+import { useEthContext } from "../../context/Ether
