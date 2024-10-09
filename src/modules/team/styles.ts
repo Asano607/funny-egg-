@@ -43,4 +43,14 @@ export const TeamTitle = styled.div`
   }
 `;
 
-export const TeamMembe
+export const TeamMembers = styled.div`
+  display: flex;
+  align-items: flex-start;
+  margin-top: 70px;
+  justify-content: space-between;
+  @media screen and (max-width: 1320px) {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 30px;
+  }
+  @media screen 
