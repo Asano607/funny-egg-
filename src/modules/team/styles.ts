@@ -53,4 +53,17 @@ export const TeamMembers = styled.div`
     grid-template-columns: repeat(2, 1fr);
     grid-gap: 30px;
   }
-  @media screen 
+  @media screen and (max-width: 690px) {
+    grid-template-columns: 1fr;
+    margin-top: 30px;
+  }
+`;
+
+export const TeamMemberItem = styled.div`
+  max-width: 295px;
+  text-align: center;
+  justify-self: center;
+  img {
+    width: 295px;
+    height: 295px;
+    border: 5px sol
