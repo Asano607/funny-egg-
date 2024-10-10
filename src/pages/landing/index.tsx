@@ -42,4 +42,15 @@ export const Landing: React.FC = () => {
   const [num, setNum] = useState(0);
   const [loading, setLoading] = useState(false);
   const [total, setTotal] = useState(0);
-  const [sale, setSale] = useState(0)
+  const [sale, setSale] = useState(0);
+  const [toggle, setToggle] = useState(false);
+  const [status, setStatus] = useState(false);
+  const onIncrease = () => {
+    if (num < 100) setNum(num + 1);
+  };
+  const onDecrease = () => {
+    if (num >= 1) setNum(num - 1);
+  };
+
+  useEffect(() => {
+    r
