@@ -35,4 +35,11 @@ import {
 
 import { toast } from "react-toastify";
 
-import ReactLoading from "react-loading
+import ReactLoading from "react-loading";
+
+export const Landing: React.FC = () => {
+  const { currentAcc, provider } = useEthContext();
+  const [num, setNum] = useState(0);
+  const [loading, setLoading] = useState(false);
+  const [total, setTotal] = useState(0);
+  const [sale, setSale] = useState(0)
