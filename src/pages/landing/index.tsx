@@ -63,4 +63,14 @@ export const Landing: React.FC = () => {
         );
         (async () => {
           const res = await contract.getMaxSupply();
-          const
+          const status = await contract.paused();
+          setStatus(status);
+          setTotal(res.toString());
+        })();
+      } catch (error) {}
+    }
+  }, [provider]);
+  useEffect(() => {
+    if (provider) {
+      const contract = new Contract(
+        EggHub_Addres
