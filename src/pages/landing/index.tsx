@@ -53,4 +53,14 @@ export const Landing: React.FC = () => {
   };
 
   useEffect(() => {
-    r
+    reset();
+    if (provider) {
+      try {
+        const contract = new Contract(
+          EggHub_Address,
+          EggHub_Abi,
+          provider.getSigner()
+        );
+        (async () => {
+          const res = await contract.getMaxSupply();
+          const
