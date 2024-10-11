@@ -93,4 +93,14 @@ export const Landing: React.FC = () => {
       if (Number(sale) >= Number(total)) {
         toast.error("You can't mint anymore.", { theme: "dark" });
       } else {
-        setLoading(true)
+        setLoading(true);
+
+        if (toggle) {
+          try {
+            const contract = new Contract(
+              USDC_Address,
+              USDC_Abi,
+              provider.getSigner()
+            );
+            const balance = await contract.balanceOf(currentAcc);
+         
