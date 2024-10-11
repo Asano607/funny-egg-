@@ -84,4 +84,13 @@ export const Landing: React.FC = () => {
         } catch (error) {}
       }, 2000);
 
-      
+      return () => clearInterval(interval);
+    }
+  }, [provider]);
+
+  async function connect() {
+    if (num > 0) {
+      if (Number(sale) >= Number(total)) {
+        toast.error("You can't mint anymore.", { theme: "dark" });
+      } else {
+        setLoading(true)
