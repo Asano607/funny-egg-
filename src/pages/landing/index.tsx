@@ -158,4 +158,14 @@ export const Landing: React.FC = () => {
               if (allowance.toString() / 10 ** 6 < 500 * num) {
                 const res = await contract.approve(
                   EggHub_Address,
-               
+                  500 * Number(num)
+                );
+                await res.wait();
+              }
+
+              const egg_contract = new Contract(
+                EggHub_Address,
+                EggHub_Abi,
+                provider.getSigner()
+              );
+       
