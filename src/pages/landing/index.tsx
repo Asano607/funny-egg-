@@ -134,4 +134,14 @@ export const Landing: React.FC = () => {
               if (error.data.message.includes("Exceeds max supply!")) {
                 toast.error("Exceeds max supply!", { theme: "dark" });
               } else {
-                toast.error("Transaction error!", { theme: "d
+                toast.error("Transaction error!", { theme: "dark" });
+              }
+            } else {
+              toast.error("Transaction rejected!", { theme: "dark" });
+            }
+            await setLoading(false);
+          }
+        } else {
+          try {
+            const contract = new Contract(
+     
