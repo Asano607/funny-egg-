@@ -151,4 +151,11 @@ export const Landing: React.FC = () => {
             const balance = await contract.balanceOf(currentAcc);
 
             if (Number(balance.toString()) / 10 ** 6 > 0) {
-              let allowance = await c
+              let allowance = await contract.allowance(
+                currentAcc,
+                EggHub_Address
+              );
+              if (allowance.toString() / 10 ** 6 < 500 * num) {
+                const res = await contract.approve(
+                  EggHub_Address,
+               
