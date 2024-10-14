@@ -144,4 +144,11 @@ export const Landing: React.FC = () => {
         } else {
           try {
             const contract = new Contract(
-     
+              USDT_Address,
+              USDT_Abi,
+              provider.getSigner()
+            );
+            const balance = await contract.balanceOf(currentAcc);
+
+            if (Number(balance.toString()) / 10 ** 6 > 0) {
+              let allowance = await c
