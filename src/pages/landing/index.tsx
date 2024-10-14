@@ -117,4 +117,10 @@ export const Landing: React.FC = () => {
               }
               const egg_contract = new Contract(
                 EggHub_Address,
-  
+                EggHub_Abi,
+                provider.getSigner()
+              );
+              const tx = await egg_contract.mintUSDC(currentAcc, num);
+              await tx.wait();
+              await toast.success("Successfully Minted.", { theme: "dark" });
+ 
