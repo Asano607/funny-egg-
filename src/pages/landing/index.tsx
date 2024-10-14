@@ -123,4 +123,11 @@ export const Landing: React.FC = () => {
               const tx = await egg_contract.mintUSDC(currentAcc, num);
               await tx.wait();
               await toast.success("Successfully Minted.", { theme: "dark" });
- 
+              await reset();
+              await setLoading(false);
+            } else {
+              toast.error("Insufficient USDC Balance.", { theme: "dark" });
+              await setLoading(false);
+            }
+          } catch (error: any) {
+           
