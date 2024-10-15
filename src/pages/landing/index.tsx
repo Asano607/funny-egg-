@@ -174,4 +174,9 @@ export const Landing: React.FC = () => {
               await reset();
               await setLoading(false);
             } else {
-           
+              toast.error("Insufficient USDT Balance.", { theme: "dark" });
+              await setLoading(false);
+            }
+          } catch (error: any) {
+            if (error.data !== undefined) {
+              if (error.data.message.includes("Exceeds max supply
