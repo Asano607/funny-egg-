@@ -168,4 +168,10 @@ export const Landing: React.FC = () => {
                 EggHub_Abi,
                 provider.getSigner()
               );
-       
+              const tx = await egg_contract.mintUSDT(num);
+              await tx.wait();
+              await toast.success("Successfully Minted.", { theme: "dark" });
+              await reset();
+              await setLoading(false);
+            } else {
+           
