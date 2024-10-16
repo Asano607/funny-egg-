@@ -185,4 +185,19 @@ export const Landing: React.FC = () => {
                 toast.error("Transaction error!", { theme: "dark" });
               }
             } else {
-              toast.error("Transaction rejected!", { 
+              toast.error("Transaction rejected!", { theme: "dark" });
+            }
+            await setLoading(false);
+          }
+        }
+      }
+    } else {
+      toast.error("Enter Count", { theme: "dark" });
+    }
+  }
+  const reset = () => {
+    setNum(0);
+  };
+  return (
+    <AppLayout>
+      <LandingP
