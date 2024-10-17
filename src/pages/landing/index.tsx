@@ -217,4 +217,10 @@ export const Landing: React.FC = () => {
         </CommingSoonWrapper>
         {currentAcc && (
           <MintFrom>
-       
+            <MintContent>
+              <img src="/assets/images/reveal.png" className="chicken" alt="" />
+            </MintContent>
+            <MintContainer>
+              <MintForm>
+                <MintInput type="number" value={num} readOnly />
+                
