@@ -200,4 +200,12 @@ export const Landing: React.FC = () => {
   };
   return (
     <AppLayout>
-      <LandingP
+      <LandingPageWrapper id="home">
+        <h1 id="home-title">
+          <b>EGGCELLENT NFT CLUB</b>
+          <br />
+          <span>Chicken Eggs Farming</span>
+          <TextTypingAnimation
+            className="block"
+            key="line-1"
+            texts={["Back
