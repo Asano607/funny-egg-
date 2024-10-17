@@ -231,4 +231,13 @@ export const Landing: React.FC = () => {
                     +
                   </CountBtn>
                   <CountBtn
-                    style=
+                    style={{ borderRadius: "0 0 10px 0" }}
+                    onClick={onDecrease}
+                  >
+                    -
+                  </CountBtn>
+                </div>
+              </MintForm>
+              <span>
+                {sale}/{total}
+              
