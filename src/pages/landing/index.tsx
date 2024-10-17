@@ -223,4 +223,12 @@ export const Landing: React.FC = () => {
             <MintContainer>
               <MintForm>
                 <MintInput type="number" value={num} readOnly />
-                
+                <div>
+                  <CountBtn
+                    style={{ borderRadius: "0 10px 0 0" }}
+                    onClick={onIncrease}
+                  >
+                    +
+                  </CountBtn>
+                  <CountBtn
+                    style=
