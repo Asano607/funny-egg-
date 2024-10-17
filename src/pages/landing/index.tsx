@@ -208,4 +208,13 @@ export const Landing: React.FC = () => {
           <TextTypingAnimation
             className="block"
             key="line-1"
-            texts={["Back
+            texts={["Backed by Real-World Poultry Farm in Malaysia "]}
+          />
+        </h1>
+        <CommingSoonWrapper>
+          <span>Coming Soon - Check in Discord</span>
+          <Animbar />
+        </CommingSoonWrapper>
+        {currentAcc && (
+          <MintFrom>
+       
