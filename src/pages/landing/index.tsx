@@ -285,4 +285,18 @@ export const Landing: React.FC = () => {
                 </GitbookButton>
               ) : (
                 <span style={{ marginTop: "10px", fontSize: "25px" }}>
-                  
+                  Paused
+                </span>
+              )}
+            </MintContainer>
+          </MintFrom>
+        )}
+      </LandingPageWrapper>
+
+      <GitBookSection />
+      <RoadMapSection />
+      <TeamSection />
+      <ContactSection />
+    </AppLayout>
+  );
+};
