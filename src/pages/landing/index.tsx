@@ -270,4 +270,11 @@ export const Landing: React.FC = () => {
                 >
                   {currentAcc ? (
                     loading ? (
-                      <ReactLo
+                      <ReactLoading
+                        type={"spokes"}
+                        color={"#0098e4"}
+                        height={"30px"}
+                        width={"30px"}
+                      />
+                    ) : (
+                      `${toggle ? "USDC" :
