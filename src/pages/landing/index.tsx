@@ -240,4 +240,11 @@ export const Landing: React.FC = () => {
               </MintForm>
               <span>
                 {sale}/{total}
-              
+              </span>
+              <SwitchBtn>
+                <input
+                  checked={toggle}
+                  onChange={() => setToggle(!toggle)}
+                  type="checkbox"
+                  id={"react-switch-new"}
+                  className="react-swit
