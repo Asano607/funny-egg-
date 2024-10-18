@@ -254,4 +254,12 @@ export const Landing: React.FC = () => {
                   className="react-switch-label"
                   htmlFor={"react-switch-new"}
                 >
-                  
+                  <span className={"react-switch-button"} />
+                </label>
+              </SwitchBtn>
+
+              {!status ? (
+                <GitbookButton
+                  className="check"
+                  onClick={() => !loading && connect()}
+               
