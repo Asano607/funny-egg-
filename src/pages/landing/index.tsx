@@ -277,4 +277,12 @@ export const Landing: React.FC = () => {
                         width={"30px"}
                       />
                     ) : (
-                      `${toggle ? "USDC" :
+                      `${toggle ? "USDC" : "USDT"} Mint`
+                    )
+                  ) : (
+                    "Connect Wallet"
+                  )}
+                </GitbookButton>
+              ) : (
+                <span style={{ marginTop: "10px", fontSize: "25px" }}>
+                  
