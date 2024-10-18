@@ -247,4 +247,11 @@ export const Landing: React.FC = () => {
                   onChange={() => setToggle(!toggle)}
                   type="checkbox"
                   id={"react-switch-new"}
-                  className="react-swit
+                  className="react-switch-checkbox"
+                />
+                <label
+                  style={{ background: toggle ? "#0098e4" : "#8459FF" }}
+                  className="react-switch-label"
+                  htmlFor={"react-switch-new"}
+                >
+                  
