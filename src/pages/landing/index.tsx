@@ -262,4 +262,12 @@ export const Landing: React.FC = () => {
                 <GitbookButton
                   className="check"
                   onClick={() => !loading && connect()}
-               
+                  style={{
+                    borderRadius: "15px",
+                    width: "130px",
+                    height: "40px",
+                  }}
+                >
+                  {currentAcc ? (
+                    loading ? (
+                      <ReactLo
