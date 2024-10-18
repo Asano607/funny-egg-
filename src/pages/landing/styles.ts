@@ -19,4 +19,13 @@ export const LandingPageWrapper = styled.div`
     }
     p {
       position: relative;
-      font-weight: bo
+      font-weight: bold !important;
+      overflow: hidden;
+      font-size: 20px;
+      margin: auto;
+      line-height: 30px;
+      margin-top: 24px;
+      border-right: 2px solid #000;
+      white-space: nowrap;
+      animation: typewriter 4s steps(44) 1s 1 normal both,
+        
