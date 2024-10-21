@@ -194,4 +194,17 @@ export const Animbar = styled.div`
   left: 3px;
   border-radius: 100px;
   background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
- 
+  background-size: 400% auto;
+
+  animation: gradient 10s ease infinite;
+  margin: auto;
+  opacity: 0.8;
+  @keyframes gradient {
+    0% {
+      right: calc(100% - 80px);
+      left: 3px;
+      background-position: 0% 50%;
+    }
+    25% {
+      right: 3px;
+      
