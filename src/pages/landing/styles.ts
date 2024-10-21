@@ -43,4 +43,16 @@ export const LandingPageWrapper = styled.div`
         border-right-color: #000;
       }
       to {
-        b
+        border-right-color: transparent;
+      }
+    }
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 100%;
+    letter-spacing: 0.04em;
+    span {
+      font-size: 60px;
+      b {
+        font-family: filson-soft !important;
+        font-weight: 100;
+     
