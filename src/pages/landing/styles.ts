@@ -144,4 +144,17 @@ export const MintContainer = styled.div`
 export const MintForm = styled.div`
   display: flex;
 `;
-export c
+export const MintInput = styled.input`
+  font-size: 20px;
+  padding-left: 10px;
+  width: 80px;
+  font-weight: bold;
+  outline: none;
+  height: 60px;
+  border-radius: 10px 0 0 10px;
+  border: none;
+`;
+export const CountBtn = styled.div`
+  width: 40px;
+  height: 50%;
+  f
