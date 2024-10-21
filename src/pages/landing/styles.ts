@@ -55,4 +55,19 @@ export const LandingPageWrapper = styled.div`
       b {
         font-family: filson-soft !important;
         font-weight: 100;
-     
+      }
+      letter-spacing: 0;
+      font-weight: 100;
+    }
+  }
+  @media screen and (max-width: 768px) {
+    h1 {
+      font-size: 50px;
+      span {
+        font-size: 45px;
+      }
+    }
+  }
+  @media screen and (max-width: 500px) {
+    h1 {
+      font-size: 35p
