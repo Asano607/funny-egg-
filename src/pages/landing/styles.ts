@@ -97,4 +97,19 @@ export const MintFrom = styled.div`
 `;
 export const SwitchBtn = styled.div`
   margin-top: 5px;
-  la
+  label {
+    span {
+      margin: 0 !important;
+    }
+  }
+  input {
+    display: none;
+  }
+`;
+export const MintContent = styled.div`
+  img {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 20px;
+    @media screen and (max-width: 550px) {
+      margin-bot
