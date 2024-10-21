@@ -127,4 +127,21 @@ export const MintContainer = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
-  span
+  span {
+    font-size: 20px;
+    margin-top: 5px;
+    display: flex;
+    div {
+      font-weight: 900;
+      cursor: pointer;
+    }
+  }
+  padding: 0px 10px 0 10px;
+  a {
+    margin: 15px 0 0 0;
+  }
+`;
+export const MintForm = styled.div`
+  display: flex;
+`;
+export c
