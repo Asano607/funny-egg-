@@ -157,4 +157,15 @@ export const MintInput = styled.input`
 export const CountBtn = styled.div`
   width: 40px;
   height: 50%;
-  f
+  font-size: 18px;
+  cursor: pointer;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+`;
+
+export const CommingSoonWrapper = styled.div`
+  border: 5px solid #240d13;
+  text-transform: uppercase;
+  border-radius: 100px;
