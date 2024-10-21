@@ -169,3 +169,16 @@ export const CommingSoonWrapper = styled.div`
   border: 5px solid #240d13;
   text-transform: uppercase;
   border-radius: 100px;
+  height: 50px;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  position: relative;
+  margin-top: 20px;
+  span {
+    position: relative;
+    z-index: 1;
+    font-weight: 900;
+    font-size: 20px !i
