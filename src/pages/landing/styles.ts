@@ -70,4 +70,19 @@ export const LandingPageWrapper = styled.div`
   }
   @media screen and (max-width: 500px) {
     h1 {
-      font-size: 35p
+      font-size: 35px;
+      span {
+        font-size: 28px;
+      }
+    }
+  }
+`;
+export const MintFrom = styled.div`
+  margin-top: 20px;
+  max-width: 500px;
+  padding: 10px;
+  border: 1px solid #00000050;
+
+  background-color: #ffffff80;
+  display: flex;
+  justify-content: space-
