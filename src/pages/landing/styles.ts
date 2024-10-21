@@ -181,4 +181,17 @@ export const CommingSoonWrapper = styled.div`
     position: relative;
     z-index: 1;
     font-weight: 900;
-    font-size: 20px !i
+    font-size: 20px !important;
+    line-height: 30px;
+    /* color: #fff; */
+  }
+`;
+
+export const Animbar = styled.div`
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  border-radius: 100px;
+  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+ 
