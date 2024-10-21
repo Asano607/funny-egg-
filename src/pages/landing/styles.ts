@@ -85,4 +85,16 @@ export const MintFrom = styled.div`
 
   background-color: #ffffff80;
   display: flex;
-  justify-content: space-
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--boxWhite);
+  border-radius: 15px;
+  @media screen and (max-width: 550px) {
+    flex-direction: column;
+    width: 95%;
+    max-width: 320px;
+  }
+`;
+export const SwitchBtn = styled.div`
+  margin-top: 5px;
+  la
