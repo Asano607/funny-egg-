@@ -112,4 +112,19 @@ export const MintContent = styled.div`
     max-width: 200px;
     border-radius: 20px;
     @media screen and (max-width: 550px) {
-      margin-bot
+      margin-bottom: 20px;
+    }
+  }
+  span {
+    font-size: 30px;
+    font-weight: bold;
+  }
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+`;
+export const MintContainer = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  span
