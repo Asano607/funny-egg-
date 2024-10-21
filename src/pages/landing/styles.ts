@@ -28,4 +28,19 @@ export const LandingPageWrapper = styled.div`
       border-right: 2px solid #000;
       white-space: nowrap;
       animation: typewriter 4s steps(44) 1s 1 normal both,
-        
+        blinkTextCursor 500ms infinite;
+    }
+    @keyframes typewriter {
+      from {
+        width: 0;
+      }
+      to {
+        width: 587px;
+      }
+    }
+    @keyframes blinkTextCursor {
+      from {
+        border-right-color: #000;
+      }
+      to {
+        b
