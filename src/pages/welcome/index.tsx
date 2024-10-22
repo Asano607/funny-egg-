@@ -28,4 +28,14 @@ const WelcomeText: React.FC = () => (
         <mask id="mask" x="0" y="0" width="100%" height="100%">
           <rect x="0" y="0" width="100%" height="100%" />
           <text y={60}>EGGCELENT NFT CLUB</text>
-      
+        </mask>
+      </defs>
+      <rect x="0" y="0" width="100%" height="100%" />
+    </svg>
+    <h1 id="video-mask">EGGCELENT NFT CLUB</h1>
+  </WelcomeTitleWrapper>
+);
+
+export const Welcome: React.FC = () => {
+  const navigete = useNavigate();
+  const [mousePos, set
