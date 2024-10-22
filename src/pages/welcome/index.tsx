@@ -57,4 +57,17 @@ export const Welcome: React.FC = () => {
       const rect = document.getElementById(`rect-${i + 1}`);
       tempRectPos.push({
         x: rect?.getBoundingClientRect().x || 0,
-        y: rect?.getBoundingClientR
+        y: rect?.getBoundingClientRect().y || 0,
+      });
+    }
+
+    setChickenPos(tempChickPos);
+    setRectPos(tempRectPos);
+
+    window.addEventListener("mousemove", handleMouseMove);
+    return () => {
+      window.removeEventListener("mousemove", handleMouseMove);
+    };
+  }, []);
+
+  const ha
