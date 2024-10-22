@@ -21,4 +21,11 @@ const WelcomeText: React.FC = () => (
       <source src="/assets/rainbow.mp4" />
     </video>
     <svg
-      xmlns="htt
+      xmlns="http://www.w3.org/2000/svg"
+      preserveAspectRatio="xMidYMid slice"
+    >
+      <defs>
+        <mask id="mask" x="0" y="0" width="100%" height="100%">
+          <rect x="0" y="0" width="100%" height="100%" />
+          <text y={60}>EGGCELENT NFT CLUB</text>
+      
