@@ -43,4 +43,10 @@ export const Welcome: React.FC = () => {
     useState<Array<{ x: number; y: number }>>();
   const [rectPos, setRectPos] = useState<Array<{ x: number; y: number }>>();
   useEffect(() => {
-    let tempChickPos: Array<{ x: number; y
+    let tempChickPos: Array<{ x: number; y: number }> = [];
+    let tempRectPos: Array<{ x: number; y: number }> = [];
+    for (let i = 0; i < 4; i++) {
+      const chicken = document.getElementById(`chick-${i + 1}`);
+      tempChickPos.push({
+        x: chicken?.getBoundingClientRect().x || 0,
+        y:
