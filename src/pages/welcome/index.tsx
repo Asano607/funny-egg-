@@ -38,4 +38,9 @@ const WelcomeText: React.FC = () => (
 
 export const Welcome: React.FC = () => {
   const navigete = useNavigate();
-  const [mousePos, set
+  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
+  const [chickenPos, setChickenPos] =
+    useState<Array<{ x: number; y: number }>>();
+  const [rectPos, setRectPos] = useState<Array<{ x: number; y: number }>>();
+  useEffect(() => {
+    let tempChickPos: Array<{ x: number; y
