@@ -70,4 +70,12 @@ export const Welcome: React.FC = () => {
     };
   }, []);
 
-  const ha
+  const handleMouseMove: { (e: MouseEvent): void } = (e: MouseEvent) => {
+    setMousePos({ x: e.clientX, y: e.clientY });
+  };
+
+  return (
+    <WelcomePageWrapper>
+      <WelcomeText />
+      <WelcomeButtonWrapper>
+        <button onClick={() => navigete("/home")}>Let's Ex
