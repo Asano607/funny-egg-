@@ -49,4 +49,12 @@ export const Welcome: React.FC = () => {
       const chicken = document.getElementById(`chick-${i + 1}`);
       tempChickPos.push({
         x: chicken?.getBoundingClientRect().x || 0,
-        y:
+        y: chicken?.getBoundingClientRect().y || 0,
+      });
+    }
+
+    for (let i = 0; i < 6; i++) {
+      const rect = document.getElementById(`rect-${i + 1}`);
+      tempRectPos.push({
+        x: rect?.getBoundingClientRect().x || 0,
+        y: rect?.getBoundingClientR
