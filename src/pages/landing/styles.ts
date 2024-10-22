@@ -207,4 +207,20 @@ export const Animbar = styled.div`
     }
     25% {
       right: 3px;
-      
+      left: 3px;
+    }
+    50% {
+      right: 3px;
+      left: calc(100% - 80px);
+      background-position: 100% 50%;
+    }
+    75% {
+      right: 3px;
+      left: 3px;
+    }
+    100% {
+      right: calc(100% - 80px);
+      background-position: 0% 50%;
+    }
+  }
+`;
