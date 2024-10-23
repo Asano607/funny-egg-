@@ -78,4 +78,12 @@ export const Welcome: React.FC = () => {
     <WelcomePageWrapper>
       <WelcomeText />
       <WelcomeButtonWrapper>
-        <button onClick={() => navigete("/home")}>Let's Ex
+        <button onClick={() => navigete("/home")}>Let's Explore</button>
+      </WelcomeButtonWrapper>
+      <img src="/assets/images/welcome.png" className="polygon" alt="" />
+      {[1, 2, 3, 4].map((item) => (
+        <ChickImgWrapper
+          id={`chick-${item}`}
+          pos={mousePos}
+          key={item}
+      
