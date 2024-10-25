@@ -40,4 +40,20 @@ export const WelcomeTitleWrapper = styled.div`
   align-items: center;
   overflow: hidden;
   h1 {
-    color: #00000000
+    color: #00000000;
+    font-size: 50px;
+  }
+  video {
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  svg {
+    width: calc(100% + 10px);
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: 0; // needed for FF, Safari, Edge
+    hei
