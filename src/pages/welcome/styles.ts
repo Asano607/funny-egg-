@@ -102,4 +102,17 @@ export const WelcomeButtonWrapper = styled.div`
   justify-content: center;
   button {
     cursor: pointer;
-    te
+    text-transform: uppercase;
+    font-size: 24px;
+    width: 248px;
+    color: #fff;
+    font-weight: 800;
+    background-color: #8459ff;
+    border: none;
+    outline: none;
+    border-radius: 68px;
+    height: 68px;
+  }
+`;
+
+export const RectImgWrapper = styled.div<
