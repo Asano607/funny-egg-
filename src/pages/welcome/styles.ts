@@ -87,4 +87,19 @@ export const WelcomeTitleWrapper = styled.div`
       }
     }
     h1 {
-      fon
+      font-size: 40px;
+    }
+  }
+`;
+
+export const WelcomeButtonWrapper = styled.div`
+  margin-top: 40px;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  button {
+    cursor: pointer;
+    te
