@@ -71,4 +71,20 @@ export const WelcomeTitleWrapper = styled.div`
       mask: url(#mask);
     }
   }
-  @media 
+  @media screen and (max-width: 768px) {
+    max-width: 650px;
+    svg {
+      text {
+        font-size: 60px;
+      }
+    }
+  }
+  @media screen and (max-width: 650px) {
+    max-width: 320px;
+    svg {
+      text {
+        font-size: 29px;
+      }
+    }
+    h1 {
+      fon
