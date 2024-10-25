@@ -56,4 +56,19 @@ export const WelcomeTitleWrapper = styled.div`
     z-index: 2;
     top: 0;
     left: 0; // needed for FF, Safari, Edge
-    hei
+    height: calc(100% + 10px);
+    text {
+      font-weight: 900;
+      text-transform: uppercase;
+      width: 100%;
+      font-size: 62px;
+    }
+    rect {
+      fill: #fff;
+    }
+    > rect {
+      -webkit-mask: url(#mask);
+      mask: url(#mask);
+    }
+  }
+  @media 
