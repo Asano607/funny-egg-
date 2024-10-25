@@ -25,4 +25,19 @@ export const WelcomePageWrapper = styled.div`
   img.polygon {
     width: 250px;
     margin-top: 20px;
-    position:
+    position: relative;
+    z-index: 1;
+  }
+`;
+
+export const WelcomeTitleWrapper = styled.div`
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  max-width: 670px;
+  height: fit-content;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  h1 {
+    color: #00000000
