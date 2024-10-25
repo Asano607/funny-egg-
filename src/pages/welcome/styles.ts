@@ -13,3 +13,16 @@ const anim = keyframes`
 `;
 
 export const WelcomePageWrapper = styled.div`
+  background-color: #fff;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  img.polygon {
+    width: 250px;
+    margin-top: 20px;
+    position:
