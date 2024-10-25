@@ -94,3 +94,13 @@ export const Welcome: React.FC = () => {
       {[1, 2, 3, 4, 5, 6].map((item) => (
         <RectImgWrapper
           key={item}
+          id={`rect-${item}`}
+          pos={mousePos}
+          selfpos={rectPos ? rectPos[item - 1] : { x: 0, y: 0 }}
+        >
+          <img src={`/assets/images/rect${item}.png`} alt="" />
+        </RectImgWrapper>
+      ))}
+    </WelcomePageWrapper>
+  );
+};
