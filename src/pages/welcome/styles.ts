@@ -115,4 +115,16 @@ export const WelcomeButtonWrapper = styled.div`
   }
 `;
 
-export const RectImgWrapper = styled.div<
+export const RectImgWrapper = styled.div<{
+  pos: { x: number; y: number };
+  selfpos: { x: number; y: number };
+}>`
+  position: absolute;
+  transition: all 0.3s ease-in-out;
+  &#rect-1 {
+    width: 15%;
+    img {
+      animation: ${anim} 2.5s ease-in-out infinite;
+      width: 100%;
+    }
+    top: -10%
