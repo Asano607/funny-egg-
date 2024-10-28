@@ -195,4 +195,16 @@ export const RectImgWrapper = styled.div<{
     left: 23%;
     bottom: 30%;
     transform: ${({ pos, selfpos }) =>
-      `translateX(${
+      `translateX(${(pos.x - selfpos.x) / 30}px) translateY(${
+        (pos.y - selfpos.y) / 20
+      }px)`};
+  }
+`;
+
+export const ChickImgWrapper = styled.div<{
+  pos: { x: number; y: number };
+  selfpos: { x: number; y: number };
+}>`
+  position: absolute;
+  z-index: 1;
+  transitio
