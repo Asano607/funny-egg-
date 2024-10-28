@@ -242,4 +242,15 @@ export const ChickImgWrapper = styled.div<{
     width: 12%;
     bottom: 10%;
     left: 12%;
-    transform: ${(
+    transform: ${({ pos, selfpos }) =>
+      `translateX(${(pos.x - selfpos.x) / 23}px) translateY(${
+        (pos.y - selfpos.y) / 23
+      }px)`};
+  }
+  &#chick-4 {
+    img {
+      animation: ${anim} 3s ease-in-out infinite;
+      width: 100%;
+    }
+    width: 12%;
+    bottom: 1
