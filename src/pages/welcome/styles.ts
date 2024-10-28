@@ -138,4 +138,15 @@ export const RectImgWrapper = styled.div<{
     img {
       animation: ${anim} 3s ease-in-out infinite;
       width: 100%;
- 
+    }
+    width: 19%;
+    top: 10%;
+    left: 3%;
+    transform: ${({ pos, selfpos }) =>
+      `translateX(${(pos.x - selfpos.x) / 17}px) translateY(${
+        (pos.y - selfpos.y) / 17
+      }px)`};
+  }
+  &#rect-3 {
+    img {
+      animation: ${anim} 2.7s ease-in-
