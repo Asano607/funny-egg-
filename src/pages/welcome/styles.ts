@@ -253,4 +253,16 @@ export const ChickImgWrapper = styled.div<{
       width: 100%;
     }
     width: 12%;
-    bottom: 1
+    bottom: 12%;
+    right: 12%;
+    transform: ${({ pos, selfpos }) =>
+      `translateX(${(pos.x - selfpos.x) / 25}px) translateY(${
+        (pos.y - selfpos.y) / 25
+      }px)`};
+  }
+  @media screen and (max-width: 768px) {
+    & {
+      width: 20% !important;
+    }
+  }
+`;
